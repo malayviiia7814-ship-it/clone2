@@ -1,0 +1,140 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  background: #f9f9f9;
+  color: #333;
+}
+
+/* Header - Flex */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #222;
+  color: white;
+  padding: 15px 30px;
+}
+.nav a {
+  margin-left: 15px;
+  color: white;
+  text-decoration: none;
+}
+.nav a:hover {
+  color: #78d400;
+  transition: color 0.3s ease;
+}
+
+/* Hero - Grid */
+.hero {
+  display: grid;
+  place-items: center;
+  height: 250px;
+  background: linear-gradient(to right, #125286, #00bcd4);
+  color: white;
+}
+.hero-text h2 {
+  font-size: 2rem;
+}
+.hero-text p {
+  font-size: 1.1rem;
+  margin-top: 10px;
+}
+
+/* Blog Posts - Grid */
+.posts-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+  gap: 20px;
+  padding: 30px;
+}
+.post {
+  background: white;
+  padding: 20px;
+  border-left: 4px solid #00bcd4;
+  transition: transform 0.3s ease;
+}
+.post:hover {
+  transform: translateY(-5px);
+}
+
+/* Featured Cards - Flex + Transform */
+.featured {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  padding: 30px;
+  background: #fff;
+}
+.card {
+  background: #e3f2fd;
+  padding: 20px;
+  width: 280px;
+  margin: 10px;
+  border-radius: 8px;
+  transition: transform 0.3s ease;
+}
+.card:hover {
+  transform: scale(1.05);
+}
+
+/* Newsletter - Flex */
+.newsletter {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+.newsletter form {
+  display: flex;
+  justify-content: center;
+  margin-top: 20px;
+}
+.newsletter input {
+  padding: 10px;
+  width: 250px;
+  border: none;
+}
+.newsletter button {
+  padding: 10px 20px;
+  background: #00bcd4;
+  border: none;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+.newsletter button:hover {
+  background: #0097a7;
+}
+
+/* Footer - Grid */
+.footer {
+  display: grid;
+  place-items: center;
+  padding: 20px;
+  background: #333;
+  color: white;
+  gap: 5px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  .header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+  .nav {
+    margin-top: 10px;
+  }
+  .newsletter form {
+    flex-direction: column;
+  }
+  .newsletter input {
+    width: 100%;
+    margin-bottom: 10px;
+  }
+}
